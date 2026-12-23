@@ -15,3 +15,4 @@ This is a college project. Before accepting personal data on a public service, i
 
 ## Design
 The browser handles timers, charts, coaching interfaces and reports. Python validates results and checks team membership. PPR scores are custom training estimates. The IFAB summaries are study material. See https://www.theifab.com/laws/latest/ for the rules. jsPDF is bundled with its license. The banner is AI-generated.
+Phase 2 - Advanced Football Training and Email OTP Update
